@@ -1,0 +1,91 @@
+@baseUrl = http://localhost:5255
+
+###
+
+POST {{baseUrl}}/api/livro/cadastrar
+Content-Type: application/json
+
+{
+  "nome": "Clean Code",
+  "autor": "Robert C. Martin",
+  "criadoEm": "2026-10-20T19:00:00"
+}
+
+###
+
+POST {{baseUrl}}/api/livro/cadastrar
+Content-Type: application/json
+
+{
+  "nome": "Domain-Driven Design",
+  "autor": "Eric Evans",
+  "criadoEm": "2026-10-20T19:10:00"
+}
+
+###
+
+POST {{baseUrl}}/api/livro/cadastrar
+Content-Type: application/json
+
+{
+  "nome": "Clean Code",
+  "autor": "Robert C. Martin",
+  "criadoEm": "2026-10-20T19:00:00"
+}
+
+###
+
+GET {{baseUrl}}/api/livro/listar
+
+###
+
+GET {{baseUrl}}/api/livro/buscar/Clean Code
+
+###
+
+GET {{baseUrl}}/api/livro/buscar/Livro Inexistente
+
+###
+
+PUT {{baseUrl}}/api/livro/emprestar
+Content-Type: application/json
+
+{
+  "livroId": 1
+}
+
+###
+
+PUT {{baseUrl}}/api/livro/emprestar
+Content-Type: application/json
+
+{
+  "livroId": 1
+}
+
+###
+
+PUT {{baseUrl}}/api/livro/devolver
+Content-Type: application/json
+
+{
+  "livroId": 1
+}
+
+###
+
+PUT {{baseUrl}}/api/livro/devolver
+Content-Type: application/json
+
+{
+  "livroId": 2
+}
+
+###
+
+GET {{baseUrl}}/api/livro/disponiveis
+
+###
+
+GET {{baseUrl}}/api/livro/emprestados
+```
